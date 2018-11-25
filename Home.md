@@ -2,6 +2,7 @@
 
 ![](https://imgur.com/a/siyUQfy)
 ![](https://imgur.com/38IqPjY)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/SuCWTZe"><a href="//imgur.com/SuCWTZe"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
   The Open Yag-E project is a modular open source Laser cutter and engraver platform for Led cutting laser units.
 Started by Jeff Thompson Oct 2018. 
