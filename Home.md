@@ -10,3 +10,5 @@ Started by Jeff Thompson Oct 2018.
 
   The range of electronics and firmware is big, you can simply use an old 3d printer board and firmware or GRBL on atmel or arm based controller. Initially this gethub is geared to making dedicated controller boards for the Yag-E. 
 
+Open yag-E on thingiverse https://www.thingiverse.com/thing:3170231
+
